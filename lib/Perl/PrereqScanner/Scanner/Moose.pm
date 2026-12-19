@@ -116,7 +116,7 @@ sub scan_for_prereqs {
     } else {
       # no version or funky blocks in code, yay!
       $req->add_minimum( $_ => 0 ) for
-        grep { Params::Util::_CLASS($_) }
+        grep { Params::SomeUtil::_CLASS($_) }
         map  { $self->_q_contents( $_ ) }
         grep { $_->isa('PPI::Token::Quote') || $_->isa('PPI::Token::QuoteLike') }
         @$hunk;
