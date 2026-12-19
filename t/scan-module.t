@@ -35,7 +35,7 @@ module_prereq_is(
     'Module::Path'                  => 0,
     'Moo'                           => '2.000000',
     'PPI'                           => '1.215',
-    'Params::Util'                  => 0,
+    'Params::SomeUtil'              => 0,
     'Perl::PrereqScanner::Scanner'  => 0,
     'String::RewritePrefix'         => '0.005',
     'Types::Standard'               => 0,
